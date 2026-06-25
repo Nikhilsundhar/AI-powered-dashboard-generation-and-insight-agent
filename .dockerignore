@@ -1,0 +1,24 @@
+# Ignore Node.js dependencies and builds
+**/node_modules/
+**/dist/
+**/npm-debug.log*
+
+# Ignore Python virtual environments and caches
+venv/
+.venv/
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore Git files
+.git/
+.gitignore
+
+# Ignore local config and temporary files
+.env
+.env.local
+.adk/
+.gemini/
+brain/
+*.log
